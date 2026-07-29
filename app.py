@@ -310,9 +310,5 @@ elif st.session_state.active_tab == "delete":
                 except Exception as err:
                     st.error(f"An error occurred: {err}")
 
-# ----------------------------- Footer ----------------------------- #
 
-st.markdown(
-    f'<p class="app-footer">{len(files)} file(s) in storage &middot; Built with <span>♥</span> using Python &amp; Streamlit &middot; FileVault</p>',
-    unsafe_allow_html=True,
-)
+
